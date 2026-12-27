@@ -22,3 +22,7 @@ CMakeUserPresets.json
 Brewfile.lock.json
 
 vcpkg.json
+
+# Claude Code/Ai
+.claude
+.claude/**
