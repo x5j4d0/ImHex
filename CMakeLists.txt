@@ -15,6 +15,7 @@ option(IMHEX_BUILD_HARDENING            "Enable hardening flags for build"      
 option(IMHEX_GENERATE_PACKAGE           "Specify if a cpack package should be built. (Windows only)"                                    OFF)
 option(IMHEX_RESOLVE_RUNTIME_DEPS       "Resolve and bundle runtime dependencies during installation"                                  ON )
 option(IMHEX_MACOS_CREATE_BUNDLE        "Creates a macOS .app bundle when building (macOS only)"                                        ON )
+option(IMHEX_RESIGN_BUNDLE              "Ad-hoc re-sign the macOS .app bundle with entitlements on install (macOS only)"                OFF)
 option(IMHEX_ENABLE_UNITY_BUILD         "Enables building ImHex as a unity build."                                                      OFF)
 option(IMHEX_ENABLE_PRECOMPILED_HEADERS "Enable precompiled headers"                                                                    OFF)
 option(IMHEX_ENABLE_CXX_MODULES         "Enable C++20 Module compilation. Testing only!"                                                OFF)
